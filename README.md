@@ -13,7 +13,8 @@ A fully functioning chess bot that combines a deep learning model for position e
 
 ## Demo
 
-*(Add a screenshot of your application here if available)*
+<img width="1919" height="1021" alt="Demo" src="https://github.com/user-attachments/assets/e9bdc911-b33d-4015-b109-465858fc32f4" />
+
 
 ## Prerequisites
 
